@@ -1,0 +1,10 @@
+module.exports = {
+	singleQuote: true,
+	useTabs: true,
+	tabWidth: 4,
+	trailingComma: 'all',
+	printWidth: 100,
+	endOfLine: 'lf',
+	arrowParens: 'avoid',
+	jsxSingleQuote: true,
+};

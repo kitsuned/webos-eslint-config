@@ -1,0 +1,67 @@
+{
+  "name": "@kitsuned/eslint-config",
+  "version": "0.1.0",
+  "description": "Shared ESLint and Prettier configuration for webOS apps and services",
+  "license": "MIT",
+  "main": "./base.cjs",
+  "exports": {
+    ".": "./base.cjs",
+    "./app": "./app.cjs",
+    "./service": "./service.cjs",
+    "./utils": "./utils.cjs",
+    "./prettier": "./prettier.cjs",
+    "./react": "./react.mjs"
+  },
+  "files": [
+    "*.cjs",
+    "react.mjs"
+  ],
+  "dependencies": {
+    "@eslint/js": "10.0.1",
+    "@stylistic/eslint-plugin": "6.0.1",
+    "@typescript-eslint/parser": "8.74.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-import-resolver-typescript": "4.4.5",
+    "eslint-plugin-import-x": "4.18.1",
+    "eslint-plugin-prettier": "5.5.7",
+    "eslint-plugin-sonarjs": "4.2.3",
+    "globals": "17.14.0",
+    "typescript-eslint": "8.74.0"
+  },
+  "peerDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.7",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "prettier": "^3.10.1",
+    "typescript": ">=5.0.0 <6.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@eslint-react/eslint-plugin": {
+      "optional": true
+    },
+    "eslint-plugin-react-hooks": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "eslint": "10.16.0",
+    "prettier": "3.10.1",
+    "typescript": "6.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kitsuned/webos-eslint-config.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kitsuned/webos-eslint-config/issues"
+  },
+  "homepage": "https://github.com/kitsuned/webos-eslint-config#readme",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "packageManager": "yarn@4.19.0",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}
